@@ -1,0 +1,17 @@
+{
+  "name": "document-tracking-app",
+  "version": "1.0.0",
+  "description": "Document tracking with timestamp and signatures",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^35.0.0"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "fs-extra": "^11.2.0"
+  }
+}
